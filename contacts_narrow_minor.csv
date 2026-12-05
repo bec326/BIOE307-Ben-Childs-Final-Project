@@ -1,0 +1,16 @@
+pdb_id,assembly,protein_chain,protein_subchain,protein_residue,protein_residue_number,protein_atom,dna_chain,dna_subchain,dna_residue,dna_residue_number,dna_atom,distance_angstrom,minor_reference_distance,major_reference_distance,groove,minor_groove_width,narrow_minor_groove,cluster_id,representative_chain
+4LB5,1,B,B,LYS,37,NZ,C,C,DG,6,N2,5.402,5.402,9.997,minor,3.9,True,cluster_01072,False
+4LB5,1,B-2,B-2,LYS,37,NZ,C-2,C-2,DG,6,N2,5.403,5.403,9.997,minor,3.9,True,cluster_01072,False
+5T2H,1,A,A,TRP,140,NE1,C,C,DA,16,N3,5.64,5.64,7.775,minor,4.886,True,cluster_00345,False
+5T8D,1,A,A,TRP,140,CH2,C,C,DA,16,C2,4.433,4.475,6.93,minor,4.404,True,cluster_00345,False
+5V0Q,1,A,A,TRP,140,NE1,C,C,DA,16,N3,5.699,5.699,9.04,minor,4.883,True,cluster_00345,False
+6BDB,1,A,A,TRP,140,CH2,B,B,DT,10,O2,4.583,4.583,7.883,minor,3.861,True,cluster_00345,False
+6UVW,1,A,A,TRP,140,CH2,C,C,DA,16,N3,4.571,4.571,7.265,minor,4.673,True,cluster_00345,False
+6UW0,1,A,A,TRP,140,CH2,F,F,DG,16,N2,3.575,3.575,7.065,minor,4.903,True,cluster_00345,False
+7RCC,1,A,A,TRP,140,CH2,E,E,DG,10,N2,3.174,3.174,6.834,minor,4.73,True,cluster_00345,False
+7RCE,1,A,A,TRP,140,CH2,B,B,DG,10,N2,3.666,3.666,7.074,minor,4.27,True,cluster_00345,False
+7RCF,1,A,A,TRP,140,CH2,B,B,DG,10,N2,3.729,3.729,7.015,minor,4.576,True,cluster_00345,False
+7RCG,1,A,A,TRP,140,CH2,B,B,DG,10,N2,3.83,3.83,7.118,minor,4.239,True,cluster_00345,False
+9PZH,1,A,A,TRP,140,CH2,C,C,DA,16,N3,4.47,4.47,6.987,minor,4.676,True,cluster_00345,False
+9Q0H,1,A,A,TRP,140,CH2,C,C,DA,16,N3,4.6,4.6,7.102,minor,4.714,True,cluster_00345,False
+9Q7V,1,A,A,TRP,140,CH2,C,C,DA,16,N3,4.847,4.847,7.71,minor,4.875,True,cluster_00345,False
