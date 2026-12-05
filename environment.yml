@@ -1,0 +1,11 @@
+name: rohs2009
+channels:
+  - conda-forge
+dependencies:
+  - python>=3.10
+  - matplotlib
+  - pandas
+  - numpy
+  - scipy
+  - gemmi
+  - biopython
